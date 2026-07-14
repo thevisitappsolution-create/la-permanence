@@ -1,0 +1,184 @@
+{
+  "id": "a2",
+  "chapter": 2,
+  "order": 2,
+  "title": "La faute introuvable",
+  "difficulty": "Difficile",
+  "characterId": "karim",
+  "recit": "Douze ans que je fais du chiffre pour eux, jamais un avertissement. Le mois dernier, la direction m'annonce que mon secteur passe de Lyon à Lille. Lille ! J'ai deux enfants scolarisés ici, j'ai dit non. Une semaine après : mise à pied, convocation, licenciement pour faute grave. Faute grave ! Comme un voleur. Pas de préavis, pas d'indemnité, rien. Mon chef n'a même pas osé me regarder en réunion. Douze ans, maître. Ils n'ont pas le droit de me traiter comme ça… si ?",
+  "actionPoints": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Ton contrat contient-il une clause de mobilité ?",
+      "isKey": true,
+      "answer": "« Je l'ai relu dix fois : rien. Mon contrat mentionne “secteur Lyon et sa région”. Aucune clause de mobilité, aucun avenant signé depuis. »",
+      "revealsFactId": "f1"
+    },
+    {
+      "id": "q2",
+      "text": "Quand as-tu reçu la convocation, et quand a eu lieu l'entretien ?",
+      "isKey": true,
+      "answer": "« La lettre m'a été remise en main propre un lundi. L'entretien préalable était le jeudi de la même semaine, trois jours après. Tout est allé très vite. »",
+      "revealsFactId": "f2"
+    },
+    {
+      "id": "q3",
+      "text": "Que s'est-il passé juste après ton refus ?",
+      "isKey": false,
+      "answer": "« Mise à pied conservatoire immédiate. On m'a demandé de rendre le badge et la voiture le jour même, sans salaire en attendant. »",
+      "revealsFactId": "f3"
+    },
+    {
+      "id": "q4",
+      "text": "Qu'as-tu touché à ton départ ?",
+      "isKey": false,
+      "answer": "« Rien. Ni préavis, ni indemnité de licenciement. Juste mes congés payés restants. On m'a dit : “faute grave, c'est comme ça”. »",
+      "revealsFactId": "f4"
+    },
+    {
+      "id": "q5",
+      "text": "Douze ans d'ancienneté, ça te protège, non ?",
+      "isKey": false,
+      "answer": "« C'est ce que je pensais ! Douze ans, de bons résultats, jamais un reproche écrit. Je me disais qu'ils ne pouvaient rien contre moi. »",
+      "revealsFactId": "f5"
+    },
+    {
+      "id": "q6",
+      "text": "Comment ça se passait avec ton manager ?",
+      "isKey": false,
+      "answer": "« Correct. De la pression sur les objectifs comme partout, mais rien de personnel. Ce n'est pas lui, c'est la direction qui a décidé la réorganisation des secteurs. »",
+      "revealsFactId": "f6"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "text": "Mutation de Lyon à Lille imposée sans clause de mobilité au contrat ; son refus a déclenché le licenciement.",
+      "illegal": true,
+      "irregularityId": "irr1",
+      "explanation": "Changer de région sans clause de mobilité modifie le contrat de travail. Le salarié peut refuser : ce refus n'est pas une faute, encore moins une faute grave."
+    },
+    {
+      "id": "f2",
+      "text": "Trois jours seulement entre la remise de la convocation et l'entretien préalable.",
+      "illegal": true,
+      "irregularityId": "irr2",
+      "explanation": "La loi impose au moins 5 jours ouvrables pleins entre la convocation et l'entretien, pour préparer sa défense."
+    },
+    {
+      "id": "f3",
+      "text": "Mise à pied conservatoire immédiate, sans salaire, dans l'attente de la procédure.",
+      "illegal": false,
+      "trapExplanation": "Piège : la mise à pied conservatoire est légale le temps de la procédure quand une faute grave est invoquée. Mais si la faute grave tombe, elle devra être payée rétroactivement."
+    },
+    {
+      "id": "f4",
+      "text": "Aucun préavis ni indemnité de licenciement versés.",
+      "illegal": false,
+      "trapExplanation": "Piège : c'est l'effet normal de la faute grave, pas une irrégularité en soi. Le vrai combat est de faire tomber la qualification de faute grave — tout le reste suivra."
+    },
+    {
+      "id": "f5",
+      "text": "12 ans d'ancienneté, aucun reproche écrit en 12 ans.",
+      "illegal": false,
+      "trapExplanation": "L'ancienneté ne rend pas un licenciement illégal et ne protège pas contre la faute grave. Elle pèsera en revanche sur le montant des indemnités si le licenciement est jugé sans cause."
+    },
+    {
+      "id": "f6",
+      "text": "Relations professionnelles correctes, pression commerciale ordinaire.",
+      "illegal": false,
+      "trapExplanation": "Fausse piste : une pression managériale ordinaire, non ciblée, n'est pas un fait juridiquement exploitable ici."
+    }
+  ],
+  "irregularities": [
+    {
+      "id": "irr1",
+      "label": "Licencié pour avoir refusé une mutation sans clause de mobilité",
+      "foundations": [
+        {
+          "text": "Le contrat ne peut être modifié qu'avec l'accord des deux parties : refuser un changement de lieu hors clause de mobilité n'est pas une faute.",
+          "article": "Art. 1193 C. civ. + arrêt Raquin (Cass. soc., 8 oct. 1987)",
+          "correct": true
+        },
+        {
+          "text": "L'employeur doit consulter le comité social et économique avant toute réorganisation importante.",
+          "article": "Art. L2312-8 C. trav.",
+          "correct": false,
+          "whyWrong": "La consultation du CSE concerne la marche générale de l'entreprise ; elle ne rend pas la mutation individuelle de Karim opposable ou fautive."
+        },
+        {
+          "text": "Un salarié peut refuser toute mutation au-delà de 50 kilomètres de son domicile.",
+          "article": "Aucun texte ne fixe une distance",
+          "correct": false,
+          "whyWrong": "Aucune loi ne fixe de seuil kilométrique. Le critère est contractuel : y a-t-il une clause de mobilité, et le nouveau lieu est-il dans le même secteur géographique ?"
+        }
+      ]
+    },
+    {
+      "id": "irr2",
+      "label": "Le délai de convocation à l'entretien n'a pas été respecté",
+      "foundations": [
+        {
+          "text": "L'entretien préalable ne peut avoir lieu moins de 5 jours ouvrables après la présentation de la convocation.",
+          "article": "Art. L1232-2 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "La convocation doit être envoyée uniquement par huissier de justice.",
+          "article": "Aucun texte ne l'exige",
+          "correct": false,
+          "whyWrong": "Lettre recommandée ou remise en main propre contre décharge suffisent. Le problème n'est pas le mode d'envoi, c'est le délai."
+        },
+        {
+          "text": "L'entretien doit se tenir dans les 15 jours suivant les faits reprochés.",
+          "article": "Aucun texte ne fixe ce délai",
+          "correct": false,
+          "whyWrong": "Le délai qui existe est celui de 2 mois pour engager des poursuites disciplinaires après connaissance des faits (L1332-4) — pas 15 jours pour l'entretien."
+        }
+      ]
+    }
+  ],
+  "sanctions": [
+    {
+      "id": "s1",
+      "plan": "Réparation au salarié",
+      "question": "Si le licenciement est jugé sans cause réelle et sérieuse, qu'obtient Karim avec 12 ans d'ancienneté ?",
+      "options": ["1 mois de salaire maximum", "Entre 3 et 11 mois de salaire brut", "36 mois automatiques"],
+      "correctIndex": 1,
+      "explanation": "Le barème (art. L1235-3) prévoit entre 3 et 11 mois de salaire pour 12 ans d'ancienneté — auxquels s'ajoutent le préavis, l'indemnité de licenciement et le rappel de la mise à pied, puisque la faute grave tombe."
+    },
+    {
+      "id": "s2",
+      "plan": "Procédure",
+      "question": "Et le délai de convocation non respecté, à lui seul, ça vaut quoi ?",
+      "options": ["L'annulation du licenciement", "Jusqu'à 1 mois de salaire", "Rien du tout"],
+      "correctIndex": 1,
+      "explanation": "Une irrégularité de procédure ne rend pas le licenciement nul : elle est indemnisée jusqu'à 1 mois de salaire (art. L1235-2). C'est l'absence de cause réelle et sérieuse qui coûte cher."
+    },
+    {
+      "id": "s3",
+      "plan": "Ce qui redevient dû",
+      "question": "Si la faute grave est écartée par le juge, que doit rembourser l'employeur en plus ?",
+      "options": ["Seulement les congés payés", "La mise à pied, le préavis et l'indemnité de licenciement", "Une amende à l'État"],
+      "correctIndex": 1,
+      "explanation": "La faute grave écartée, tout ce qu'elle avait fait sauter redevient dû : salaire de la mise à pied conservatoire, indemnité compensatrice de préavis et indemnité légale de licenciement."
+    }
+  ],
+  "conseil": null,
+  "verdict": {
+    "outcome": "illegal",
+    "stampText": "ILLÉGAL",
+    "realCase": "Dans l'affaire qui a inspiré ce cas, les juges ont écarté la faute grave : le refus d'une modification du contrat de travail n'est pas fautif. Licenciement sans cause réelle et sérieuse, rappel de la mise à pied, préavis, indemnité de licenciement et dommages-intérêts au barème.",
+    "jurisprudence": "Depuis l'arrêt Raquin (Cass. soc., 8 octobre 1987), la modification du contrat de travail exige l'accord du salarié, même quand elle est présentée comme une simple « réorganisation ». Sanctionner un refus légitime, c'est se priver soi-même de cause de licenciement."
+  },
+  "fiches": ["fiche_modification_contrat", "fiche_procedure_licenciement"],
+  "sources": [
+    {
+      "ref": "Cass. soc., 8 oct. 1987 (Raquin) ; art. 1193 C. civ. ; art. L1232-2, L1235-2, L1235-3, L1332-4 C. trav.",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/",
+      "verifiedOn": "2026-07-14",
+      "note": "Fondements et montants à faire valider par le juriste partenaire avant production (PRD §10)."
+    }
+  ]
+}

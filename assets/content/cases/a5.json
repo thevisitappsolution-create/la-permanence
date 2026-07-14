@@ -1,0 +1,132 @@
+{
+  "id": "a5",
+  "chapter": 2,
+  "order": 5,
+  "title": "Le faux bon plan",
+  "difficulty": "Expert",
+  "characterId": "thomas",
+  "recit": "J'ai vu le plan sur les réseaux : tu arrêtes de venir, l'employeur est obligé de te licencier, et hop, chômage le temps de te retourner. Alors j'ai arrêté d'aller à l'entrepôt, du jour au lendemain. Sauf que trois semaines après, pas de lettre de licenciement : un courrier bizarre qui parle de « démission présumée ». Démission ?! J'ai jamais démissionné de ma vie ! Ils essaient de m'arnaquer pour pas payer, c'est ça ? Dites-moi qu'on va les attaquer, maître. J'ai besoin de ce chômage, j'ai un crédit sur le dos.",
+  "actionPoints": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Pourquoi as-tu arrêté de venir, exactement ?",
+      "isKey": true,
+      "answer": "« Pour toucher le chômage, je vous l'ai dit. Le boulot me plaisait plus. Sur les réseaux, tout le monde disait que l'abandon de poste finissait en licenciement, donc en allocations. C'était le plan. »",
+      "revealsFactId": "f1"
+    },
+    {
+      "id": "q2",
+      "text": "Qu'as-tu reçu de ton employeur depuis ton départ ?",
+      "isKey": true,
+      "answer": "« Un recommandé au bout d'une semaine : “mise en demeure de reprendre votre poste ou de justifier votre absence sous 15 jours, faute de quoi vous serez présumé démissionnaire”. Je l'ai jeté dans un tiroir. »",
+      "revealsFactId": "f2"
+    },
+    {
+      "id": "q3",
+      "text": "Avais-tu un motif sérieux de ne pas venir — santé, danger, grève, droit de retrait ?",
+      "isKey": true,
+      "answer": "« Non, rien de tout ça. Pas malade, pas de danger, pas de grève. Juste marre. C'est pas un motif, ça ? »",
+      "revealsFactId": "f3"
+    },
+    {
+      "id": "q4",
+      "text": "As-tu répondu au courrier ou repris le travail dans le délai ?",
+      "isKey": false,
+      "answer": "« Non. Je pensais que c'était du bluff pour me faire revenir. J'ai laissé passer les 15 jours sans bouger. »",
+      "revealsFactId": "f4"
+    },
+    {
+      "id": "q5",
+      "text": "Qu'espères-tu obtenir aujourd'hui ?",
+      "isKey": false,
+      "answer": "« Le chômage, et si possible des dommages et intérêts. Ils m'ont “présumé démissionnaire” sans mon accord, c'est forcément illégal, non ? »",
+      "revealsFactId": "f5"
+    }
+  ],
+  "analysisHint": "Rappel : le client peut avoir tort. S'il n'y a aucun fait illégal, dites-le — un bon défenseur ne fabrique pas un dossier vide.",
+  "facts": [
+    {
+      "id": "f1",
+      "text": "Thomas a cessé de venir travailler du jour au lendemain, sans prévenir, pour provoquer un licenciement.",
+      "illegal": false,
+      "trapExplanation": "L'abandon de poste volontaire et sans motif n'est pas une faute de l'employeur — c'est le choix de Thomas. Depuis la réforme de 2022-2023, il ne mène plus au licenciement mais à la présomption de démission."
+    },
+    {
+      "id": "f2",
+      "text": "L'employeur a envoyé une mise en demeure en recommandé : reprendre le poste ou justifier l'absence sous 15 jours.",
+      "illegal": false,
+      "trapExplanation": "C'est exactement la procédure prévue par l'art. L1237-1-1 : mise en demeure avec un délai d'au moins 15 jours. L'employeur a respecté les règles à la lettre."
+    },
+    {
+      "id": "f3",
+      "text": "Aucun motif légitime d'absence : ni santé, ni droit de retrait, ni grève, ni obligation familiale.",
+      "illegal": false,
+      "trapExplanation": "Un motif légitime (maladie, danger, droit de retrait, exercice du droit de grève…) aurait fait obstacle à la présomption. Thomas n'en a aucun."
+    },
+    {
+      "id": "f4",
+      "text": "Thomas n'a ni répondu ni repris le travail dans le délai fixé.",
+      "illegal": false,
+      "trapExplanation": "Le silence dans le délai déclenche la présomption de démission. La lettre « bizarre » était en réalité son dernier avertissement."
+    },
+    {
+      "id": "f5",
+      "text": "Il n'a reçu ni indemnité de licenciement, ni allocations chômage.",
+      "illegal": false,
+      "trapExplanation": "Conséquence logique et légale : un démissionnaire présumé n'a droit ni à l'indemnité de licenciement, ni — sauf cas particuliers — aux allocations immédiates. Choquant pour lui, mais conforme au droit."
+    }
+  ],
+  "irregularities": [],
+  "sanctions": [],
+  "conseil": {
+    "intro": "Le dossier est vide : l'employeur a tout fait dans les règles. Reste le plus difficile — le dire au client, et bien le conseiller.",
+    "question": "Que conseillez-vous à Thomas ?",
+    "options": [
+      {
+        "id": "c1",
+        "text": "Lui expliquer la vérité : depuis la réforme de 2022-2023, l'abandon de poste sans motif légitime vaut présomption de démission (art. L1237-1-1). La procédure a été respectée ; l'orienter vers France Travail pour examiner sa situation réelle et vérifier ses droits résiduels.",
+        "correct": true,
+        "fraudulent": false,
+        "feedback": "C'est le bon conseil. Le « bon plan » des réseaux sociaux est mort en 2023 : votre rôle est d'éviter à Thomas de s'enfoncer dans une procédure perdue d'avance et de l'orienter vers les bons interlocuteurs."
+      },
+      {
+        "id": "c2",
+        "text": "Lui procurer un certificat médical antidaté couvrant la période d'absence, pour transformer l'abandon en arrêt maladie.",
+        "correct": false,
+        "fraudulent": true,
+        "feedback": "JAMAIS. C'est un faux et usage de faux : jusqu'à 3 ans d'emprisonnement et 45 000 € d'amende (art. 441-1 C. pénal) — pour Thomas, pour le médecin complice, et pour le défenseur qui l'organise. Un défenseur qui fraude détruit son client et sa propre carrière."
+      },
+      {
+        "id": "c3",
+        "text": "Saisir les prud'hommes pour faire requalifier la « démission présumée » en licenciement sans cause réelle et sérieuse.",
+        "correct": false,
+        "fraudulent": false,
+        "feedback": "Voué à l'échec : la contestation devant les prud'hommes existe (le conseil statue en principe dans un délai d'un mois), mais elle ne prospère que si la procédure est viciée ou l'absence légitime. Ici, ni l'un ni l'autre. On ne facture pas de faux espoirs."
+      },
+      {
+        "id": "c4",
+        "text": "Lui dire de retourner à l'entrepôt demain matin comme si de rien n'était.",
+        "correct": false,
+        "fraudulent": false,
+        "feedback": "Trop tard : le délai de la mise en demeure est expiré, la présomption est acquise et le contrat rompu. C'était la bonne réponse… il y a trois semaines, quand le recommandé est arrivé."
+      }
+    ]
+  },
+  "verdict": {
+    "outcome": "legal",
+    "stampText": "LÉGAL",
+    "realCase": "Depuis la loi « marché du travail » du 21 décembre 2022 et son décret d'application d'avril 2023, le salarié qui abandonne son poste et ne reprend pas le travail après mise en demeure, sans motif légitime, est présumé démissionnaire. Le « plan chômage par abandon de poste », massivement partagé en ligne, ne fonctionne plus : pas de licenciement, pas d'allocations immédiates.",
+    "jurisprudence": "Art. L1237-1-1 C. trav. : la présomption suppose une mise en demeure et un délai minimal (15 jours) laissés au salarié, et tombe en cas de motif légitime — santé, droit de retrait, grève, obligations familiales impérieuses. Le salarié peut contester devant le conseil de prud'hommes, qui statue en principe dans un délai d'un mois.",
+    "lucidityBadge": true
+  },
+  "fiches": ["fiche_abandon_poste"],
+  "sources": [
+    {
+      "ref": "Art. L1237-1-1 C. trav. (loi n° 2022-1598 du 21 déc. 2022 ; décret n° 2023-275 du 17 avril 2023) ; art. 441-1 C. pénal",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/",
+      "verifiedOn": "2026-07-14",
+      "note": "Règle récente et évolutive : vérification trimestrielle obligatoire (PRD §10). Fondements à faire valider par le juriste partenaire."
+    }
+  ]
+}

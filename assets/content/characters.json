@@ -1,0 +1,44 @@
+{
+  "characters": [
+    {
+      "id": "lea",
+      "name": "Léa",
+      "age": 24,
+      "job": "Serveuse",
+      "color": "0xFFB86A4B",
+      "bio": "Jeune serveuse en brasserie, premier vrai emploi. Enthousiaste mais épuisée."
+    },
+    {
+      "id": "karim",
+      "name": "Karim",
+      "age": 31,
+      "job": "Commercial",
+      "color": "0xFF4B6FB8",
+      "bio": "Commercial terrain, 12 ans dans la même entreprise. Vient d'être licencié pour faute grave."
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "age": 27,
+      "job": "Caissière",
+      "color": "0xFF7B4BB8",
+      "bio": "Caissière en grande surface, mère célibataire. Enchaîne les CDD depuis deux ans."
+    },
+    {
+      "id": "julie",
+      "name": "Julie",
+      "age": 33,
+      "job": "Cadre marketing",
+      "color": "0xFF2E7D5B",
+      "bio": "Cadre appréciée, enceinte de cinq mois. Sa promotion vient d'être annulée."
+    },
+    {
+      "id": "thomas",
+      "name": "Thomas",
+      "age": 26,
+      "job": "Préparateur de commandes",
+      "color": "0xFF8A8A3D",
+      "bio": "A quitté son poste du jour au lendemain en pensant toucher le chômage. Persuadé d'avoir un dossier."
+    }
+  ]
+}

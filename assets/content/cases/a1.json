@@ -1,0 +1,171 @@
+{
+  "id": "a1",
+  "chapter": 1,
+  "order": 1,
+  "title": "La mise en place",
+  "difficulty": "Facile",
+  "characterId": "lea",
+  "recit": "C'est mon premier vrai boulot, je sers dans une brasserie près de la gare. J'adore le contact, mais je suis lessivée. Le patron veut que tout soit impeccable avant l'ouverture, alors on arrive bien avant le service. Et puis il y a des trucs sur ma fiche de paie que je ne comprends pas trop… Ma mère dit que c'est normal, que « c'est la restauration ». Une fois, il m'a hurlé dessus devant toute la salle, j'en ai pleuré aux toilettes. Je ne sais pas si j'exagère. C'est peut-être moi le problème, non ?",
+  "actionPoints": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Décris-moi ta journée type, de ton arrivée à ton départ.",
+      "isKey": true,
+      "answer": "« Le service commence à 11 h 30, mais on doit tous être là à 11 h pour la mise en place : dresser les tables, remplir les frigos… Ces 30 minutes n'apparaissent nulle part, ni sur le planning, ni sur la paie. »",
+      "revealsFactId": "f1"
+    },
+    {
+      "id": "q2",
+      "text": "Montre-moi ta fiche de paie. Y a-t-il des retenues ?",
+      "isKey": true,
+      "answer": "« Oui, chaque mois il y a une ligne “caution vaisselle : −50 €”. Le patron dit que c'est pour couvrir la casse et qu'on la récupérera “un jour”. »",
+      "revealsFactId": "f2"
+    },
+    {
+      "id": "q3",
+      "text": "Ton patron te crie souvent dessus ?",
+      "isKey": false,
+      "answer": "« Non, une seule fois, un samedi de gros rush. Il s'est même à moitié excusé le lendemain. Mais ça m'a marquée. »",
+      "revealsFactId": "f3"
+    },
+    {
+      "id": "q4",
+      "text": "Tu es payée combien de l'heure ?",
+      "isKey": false,
+      "answer": "« Le SMIC hôtelier, comme tout le monde ici. J'ai vérifié, le taux horaire sur ma fiche correspond bien à la grille. »",
+      "revealsFactId": "f4"
+    },
+    {
+      "id": "q5",
+      "text": "Tu travailles le dimanche ?",
+      "isKey": false,
+      "answer": "« Un dimanche sur deux, oui. Mais c'est prévu au planning et je touche la majoration de la convention collective. »",
+      "revealsFactId": "f5"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "text": "30 minutes de « mise en place » obligatoires avant chaque service, jamais payées ni déclarées.",
+      "illegal": true,
+      "irregularityId": "irr1",
+      "explanation": "Léa est à la disposition de son employeur et exécute ses directives : c'est du temps de travail effectif, qui doit être payé."
+    },
+    {
+      "id": "f2",
+      "text": "Retenue mensuelle de 50 € sur le salaire au titre d'une « caution vaisselle ».",
+      "illegal": true,
+      "irregularityId": "irr2",
+      "explanation": "Retenir de l'argent sur le salaire pour couvrir la casse ou d'éventuelles fautes est une sanction pécuniaire, interdite."
+    },
+    {
+      "id": "f3",
+      "text": "Le patron lui a crié dessus une fois, devant les clients, un jour de rush.",
+      "illegal": false,
+      "trapExplanation": "Choquant mais légal : un éclat isolé n'est pas du harcèlement moral. Il le deviendrait s'il se répétait au point de dégrader ses conditions de travail (art. L1152-1)."
+    },
+    {
+      "id": "f4",
+      "text": "Elle est payée au SMIC hôtelier, conformément à la grille de la convention collective.",
+      "illegal": false,
+      "trapExplanation": "Payer au SMIC n'est pas illégal : c'est le minimum, pas une faute. L'illégalité commencerait en dessous."
+    },
+    {
+      "id": "f5",
+      "text": "Elle travaille un dimanche sur deux, planifié et majoré selon la convention HCR.",
+      "illegal": false,
+      "trapExplanation": "La restauration bénéficie d'une dérogation de plein droit au repos dominical. Planifié et majoré : rien à signaler."
+    }
+  ],
+  "irregularities": [
+    {
+      "id": "irr1",
+      "label": "La mise en place n'est pas payée",
+      "foundations": [
+        {
+          "text": "Tout temps où le salarié est à la disposition de l'employeur et se conforme à ses directives est du travail effectif, donc payé.",
+          "article": "Art. L3121-1 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "Toute journée de travail de plus de 6 heures ouvre droit à une pause de 20 minutes.",
+          "article": "Art. L3121-16 C. trav.",
+          "correct": false,
+          "whyWrong": "Vrai, mais hors sujet : le problème n'est pas la pause, c'est que ce temps contraint n'est pas payé du tout."
+        },
+        {
+          "text": "Les heures supplémentaires donnent lieu à une majoration de salaire.",
+          "article": "Art. L3121-36 C. trav.",
+          "correct": false,
+          "whyWrong": "On n'en est pas là : il faut d'abord faire reconnaître que la mise en place est du travail effectif. La majoration viendra ensuite, le cas échéant."
+        }
+      ]
+    },
+    {
+      "id": "irr2",
+      "label": "La « caution vaisselle » retenue sur le salaire",
+      "foundations": [
+        {
+          "text": "Les amendes et autres sanctions pécuniaires sont interdites : l'employeur ne peut pas se payer sur le salaire.",
+          "article": "Art. L1331-2 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "Le salaire doit être versé une fois par mois.",
+          "article": "Art. L3242-1 C. trav.",
+          "correct": false,
+          "whyWrong": "Le salaire est bien versé chaque mois. Le problème est ce qu'on en retire, pas sa périodicité."
+        },
+        {
+          "text": "L'employeur peut exiger un dépôt de garantie pour le matériel confié.",
+          "article": "Aucun texte ne le permet",
+          "correct": false,
+          "whyWrong": "C'est le piège : aucun texte n'autorise une « caution » prélevée sur salaire. C'est précisément ce que la loi interdit."
+        }
+      ]
+    }
+  ],
+  "sanctions": [
+    {
+      "id": "s1",
+      "plan": "Réparation au salarié",
+      "question": "Sur combien d'années en arrière Léa peut-elle réclamer ses salaires impayés ?",
+      "options": ["1 an", "3 ans", "10 ans"],
+      "correctIndex": 1,
+      "explanation": "L'action en paiement du salaire se prescrit par 3 ans (art. L3245-1 C. trav.). Léa peut réclamer toutes les mises en place des 3 dernières années, plus le remboursement des « cautions »."
+    },
+    {
+      "id": "s2",
+      "plan": "Amende",
+      "question": "Que risque l'employeur pour la retenue « caution » sur salaire ?",
+      "options": ["Un simple rappel à l'ordre", "3 750 € d'amende", "Rien s'il rembourse"],
+      "correctIndex": 1,
+      "explanation": "Infliger une sanction pécuniaire est puni de 3 750 € d'amende (art. L1334-1 C. trav.). Rembourser après coup n'efface pas l'infraction."
+    },
+    {
+      "id": "s3",
+      "plan": "Pénal",
+      "question": "Si les heures de mise en place sont volontairement non déclarées, c'est du travail dissimulé. Peine maximale ?",
+      "options": ["750 € d'amende", "7 500 € d'amende", "45 000 € d'amende et 3 ans de prison"],
+      "correctIndex": 2,
+      "explanation": "Le travail dissimulé est un délit : 45 000 € d'amende et 3 ans d'emprisonnement (art. L8224-1), multipliés par 5 pour une société. Le salarié a droit en plus à une indemnité forfaitaire de 6 mois de salaire (art. L8223-1)."
+    }
+  ],
+  "conseil": null,
+  "verdict": {
+    "outcome": "illegal",
+    "stampText": "ILLÉGAL",
+    "realCase": "Dans les affaires réelles de ce type, les juges requalifient systématiquement le temps de préparation imposé avant le service en temps de travail effectif : l'employeur est condamné à un rappel de salaires sur 3 ans, au remboursement des retenues et, lorsque la dissimulation est volontaire, à l'indemnité forfaitaire de 6 mois pour travail dissimulé.",
+    "jurisprudence": "La Cour de cassation juge de façon constante que le temps passé à la disposition de l'employeur, en se conformant à ses directives sans pouvoir vaquer à ses occupations, est du travail effectif — peu importe le nom qu'on lui donne (« mise en place », « briefing », « habillage »)."
+  },
+  "fiches": ["fiche_temps_effectif", "fiche_sanctions_pecuniaires"],
+  "sources": [
+    {
+      "ref": "Art. L3121-1, L1331-2, L1334-1, L3245-1, L8223-1, L8224-1 du Code du travail",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/",
+      "verifiedOn": "2026-07-14",
+      "note": "Fondements et montants à faire valider par le juriste partenaire avant production (PRD §10)."
+    }
+  ]
+}

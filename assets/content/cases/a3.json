@@ -1,0 +1,208 @@
+{
+  "id": "a3",
+  "chapter": 2,
+  "order": 3,
+  "title": "La caissière permanente",
+  "difficulty": "Moyen",
+  "characterId": "nadia",
+  "recit": "Ça fait deux ans que je tiens la caisse 4, tout le monde me connaît, même les clients. Mais officiellement, je suis toujours « temporaire ». On me fait signer des papiers, encore et encore, je ne compte plus. Ma cheffe dit que « c'est la procédure » et que si je fais des histoires, il y en a dix qui attendent ma place. Le dernier contrat s'est fini vendredi, et là, silence radio. J'ai ma fille à nourrir, je ne peux pas rester sans rien. Est-ce que j'ai des droits, ou c'est ça, être remplaçable ?",
+  "actionPoints": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Combien de contrats as-tu signés, et pour quel motif ?",
+      "isKey": true,
+      "answer": "« Six CDD d'affilée en deux ans, tous pour “accroissement temporaire d'activité”. Toujours la même caisse, les mêmes horaires, le même magasin. L'accroissement, il dure depuis deux ans ! »",
+      "revealsFactId": "f1"
+    },
+    {
+      "id": "q2",
+      "text": "Entre deux contrats, tu t'arrêtes combien de temps ?",
+      "isKey": true,
+      "answer": "« Jamais. Le nouveau contrat commence le lendemain du précédent, parfois je le signe le jour même à la pause. Je n'ai pas raté une seule semaine en deux ans. »",
+      "revealsFactId": "f2"
+    },
+    {
+      "id": "q3",
+      "text": "À la fin de chaque contrat, que reçois-tu exactement ?",
+      "isKey": true,
+      "answer": "« Mon dernier salaire et mes congés payés. C'est tout. Une collègue m'a parlé d'une “prime de fin de contrat”, je n'en ai jamais vu la couleur. »",
+      "revealsFactId": "f3"
+    },
+    {
+      "id": "q4",
+      "text": "Comment s'est terminé le dernier contrat ?",
+      "isKey": false,
+      "answer": "« Il est arrivé à sa date de fin, vendredi. Pas de lettre, pas d'entretien, rien. Ma cheffe m'a juste dit “on te rappellera peut-être”. »",
+      "revealsFactId": "f4"
+    },
+    {
+      "id": "q5",
+      "text": "Tu fais combien d'heures par semaine ?",
+      "isKey": false,
+      "answer": "« 24 heures, en temps partiel. C'est écrit dans le contrat, avec mes horaires. J'aimerais plus, mais au moins c'est clair. »",
+      "revealsFactId": "f5"
+    },
+    {
+      "id": "q6",
+      "text": "Et l'ambiance avec ta cheffe ?",
+      "isKey": false,
+      "answer": "« Elle est sèche avec tout le monde, ce n'est pas contre moi. Ce qui me ronge, c'est l'incertitude, pas elle. »",
+      "revealsFactId": "f6"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "text": "Six CDD successifs en deux ans, même poste, même motif d'« accroissement temporaire d'activité ».",
+      "illegal": true,
+      "irregularityId": "irr1",
+      "explanation": "La caisse 4 tourne depuis deux ans : c'est l'activité normale et permanente du magasin. Un CDD ne peut pas pourvoir durablement un tel emploi."
+    },
+    {
+      "id": "f2",
+      "text": "Les contrats s'enchaînent sans aucune interruption, signés parfois le jour même.",
+      "illegal": true,
+      "irregularityId": "irr2",
+      "explanation": "Sur le même poste, l'employeur doit respecter un délai de carence entre deux CDD. Enchaîner sans pause est une irrégularité distincte."
+    },
+    {
+      "id": "f3",
+      "text": "Aucune indemnité de fin de contrat (« prime de précarité ») versée à la fin des CDD.",
+      "illegal": true,
+      "irregularityId": "irr3",
+      "explanation": "À la fin d'un CDD non transformé en CDI, l'employeur doit verser une indemnité de précarité de 10 % de la rémunération brute totale."
+    },
+    {
+      "id": "f4",
+      "text": "Le dernier CDD s'est terminé à son terme, sans lettre ni entretien.",
+      "illegal": false,
+      "trapExplanation": "Piège : l'arrivée du terme d'un CDD n'est pas un licenciement. Aucune procédure n'est requise. L'irrégularité est ailleurs — dans le recours même à ces CDD."
+    },
+    {
+      "id": "f5",
+      "text": "Temps partiel de 24 heures hebdomadaires, horaires écrits au contrat.",
+      "illegal": false,
+      "trapExplanation": "24 heures est précisément la durée minimale légale du temps partiel (art. L3123-27), et les horaires sont contractualisés. Rien d'illégal ici."
+    },
+    {
+      "id": "f6",
+      "text": "Une cheffe sèche avec tout le monde, sans acharnement particulier.",
+      "illegal": false,
+      "trapExplanation": "Fausse piste : un management désagréable mais général et non ciblé ne constitue pas, à lui seul, un fait juridiquement exploitable."
+    }
+  ],
+  "irregularities": [
+    {
+      "id": "irr1",
+      "label": "Des CDD en boucle sur un poste permanent",
+      "foundations": [
+        {
+          "text": "Un CDD ne peut pas avoir pour effet de pourvoir durablement un emploi lié à l'activité normale et permanente de l'entreprise.",
+          "article": "Art. L1242-1 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "Un CDD ne peut jamais durer plus de 6 mois.",
+          "article": "Aucun texte ne fixe 6 mois",
+          "correct": false,
+          "whyWrong": "La durée maximale de principe est de 18 mois, renouvellements compris (L1242-8-1). Le problème n'est pas la durée de chaque contrat, mais leur objet."
+        },
+        {
+          "text": "Au troisième renouvellement, un CDD devient automatiquement un CDI.",
+          "article": "Aucun texte ne prévoit d'automatisme",
+          "correct": false,
+          "whyWrong": "Plausible mais faux : un CDD ne peut être renouvelé que deux fois, et la requalification n'est jamais automatique — c'est le juge qui la prononce."
+        }
+      ]
+    },
+    {
+      "id": "irr2",
+      "label": "Aucun délai de carence entre les contrats",
+      "foundations": [
+        {
+          "text": "À l'expiration d'un CDD, un nouveau CDD sur le même poste ne peut débuter qu'après un délai de carence.",
+          "article": "Art. L1244-3 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "L'enchaînement de CDD exige l'autorisation de l'inspection du travail.",
+          "article": "Aucun texte ne l'exige",
+          "correct": false,
+          "whyWrong": "L'inspection du travail peut contrôler et signaler, mais aucune autorisation préalable n'existe pour enchaîner des CDD."
+        },
+        {
+          "text": "Le second CDD doit obligatoirement avoir un motif différent du premier.",
+          "article": "Aucun texte ne l'impose ainsi",
+          "correct": false,
+          "whyWrong": "Ce n'est pas le motif qui doit changer : c'est le délai de carence qui doit être respecté (sauf exceptions limitées, comme le remplacement d'un salarié absent)."
+        }
+      ]
+    },
+    {
+      "id": "irr3",
+      "label": "La prime de précarité jamais versée",
+      "foundations": [
+        {
+          "text": "À la fin d'un CDD, le salarié a droit à une indemnité de fin de contrat égale à 10 % de sa rémunération totale brute.",
+          "article": "Art. L1243-8 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "La prime de précarité n'est due qu'après un an d'ancienneté.",
+          "article": "Aucun texte ne prévoit ce seuil",
+          "correct": false,
+          "whyWrong": "Aucune condition d'ancienneté : la prime est due à la fin de chaque CDD, sauf cas précis (CDI accepté, faute grave, contrat saisonnier…)."
+        },
+        {
+          "text": "La prime de précarité est de 5 % de la rémunération brute.",
+          "article": "Art. L1243-9 C. trav. (taux réduit)",
+          "correct": false,
+          "whyWrong": "Le principe est 10 %. Un accord collectif peut la limiter à 6 % — jamais 5 % — et seulement avec des contreparties (accès à la formation)."
+        }
+      ]
+    }
+  ],
+  "sanctions": [
+    {
+      "id": "s1",
+      "plan": "Réparation au salarié",
+      "question": "Si le juge requalifie les CDD en CDI, Nadia touche au minimum…",
+      "options": ["Rien : elle retrouve juste un CDI", "1 mois de salaire d'indemnité de requalification", "12 mois de salaire automatiques"],
+      "correctIndex": 1,
+      "explanation": "L'indemnité de requalification est d'au moins 1 mois de salaire (art. L1245-2). Et comme la relation devient un CDI, sa fin sans procédure devient un licenciement sans cause réelle et sérieuse : indemnités en plus."
+    },
+    {
+      "id": "s2",
+      "plan": "Rappel de prime",
+      "question": "Sur les primes de précarité jamais versées, Nadia peut réclamer…",
+      "options": ["5 % du total brut perçu", "10 % du total brut perçu", "Un forfait de 500 €"],
+      "correctIndex": 1,
+      "explanation": "10 % de toute la rémunération brute versée sur ses six CDD (art. L1243-8) — sur deux ans de salaires, la somme est loin d'être symbolique."
+    },
+    {
+      "id": "s3",
+      "plan": "Pénal",
+      "question": "Recourir au CDD en violation des règles (motif, carence), c'est aussi…",
+      "options": ["Une simple faute civile", "Un délit : 3 750 € d'amende", "Un crime"],
+      "correctIndex": 1,
+      "explanation": "C'est un délit puni de 3 750 € d'amende, portée à 7 500 € et 6 mois d'emprisonnement en récidive (art. L1248-1 et s.). L'employeur qui « fait tourner » les CDD joue avec le pénal."
+    }
+  ],
+  "conseil": null,
+  "verdict": {
+    "outcome": "illegal",
+    "stampText": "ILLÉGAL",
+    "realCase": "Dans les affaires de ce type, la requalification est acquise : des CDD enchaînés deux ans sur la même caisse pourvoient à l'évidence un emploi permanent. Indemnité de requalification, rappel des primes de précarité, et indemnités de rupture d'un CDI : l'addition change la vie du dossier.",
+    "jurisprudence": "La Cour de cassation vérifie la réalité du motif au-delà des mots du contrat : un « accroissement temporaire » qui dure deux ans n'a de temporaire que le nom. C'est à l'employeur de prouver la réalité du motif inscrit au contrat."
+  },
+  "fiches": ["fiche_requalification_cdd", "fiche_prime_precarite"],
+  "sources": [
+    {
+      "ref": "Art. L1242-1, L1243-8, L1244-3, L1245-2, L1248-1 C. trav.",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/",
+      "verifiedOn": "2026-07-14",
+      "note": "Fondements et montants à faire valider par le juriste partenaire avant production (PRD §10)."
+    }
+  ]
+}

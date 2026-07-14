@@ -1,0 +1,186 @@
+{
+  "id": "a4",
+  "chapter": 3,
+  "order": 4,
+  "title": "La promotion reportée",
+  "difficulty": "Difficile",
+  "characterId": "julie",
+  "recit": "En janvier, ma directrice me confirme que le poste de responsable d'équipe est pour moi — « c'est acté, l'annonce est une formalité ». En février, j'annonce ma grossesse. Une semaine plus tard, on me parle de « recentrage des priorités » et la promotion est « reportée ». Depuis, on m'a retiré deux gros dossiers. En réunion, le directeur commercial a lâché : « les jeunes mamans ont d'autres priorités, c'est humain ». Tout le monde a ri. Moi, j'avais envie de disparaître. Je deviens parano, ou il se passe vraiment quelque chose ?",
+  "actionPoints": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Reprenons la chronologie : l'annulation, c'était quand par rapport à l'annonce de ta grossesse ?",
+      "isKey": true,
+      "answer": "« Promotion confirmée le 12 janvier. Grossesse annoncée le 3 février. “Report” annoncé le 10 février, une semaine après, jour pour jour. J'ai gardé tous les mails. »",
+      "revealsFactId": "f1"
+    },
+    {
+      "id": "q2",
+      "text": "Cette phrase en réunion, tu peux me la redonner exactement ? Des témoins ?",
+      "isKey": true,
+      "answer": "« “Les jeunes mamans ont d'autres priorités, c'est humain.” Devant huit personnes. Deux collègues m'ont écrit après pour me dire qu'ils étaient choqués. J'ai gardé leurs messages. »",
+      "revealsFactId": "f2"
+    },
+    {
+      "id": "q3",
+      "text": "Qui a finalement eu le poste ?",
+      "isKey": true,
+      "answer": "« Un collègue arrivé il y a deux ans, jamais managé personne. Moi j'ai sept ans de maison et un entretien annuel “excellent” signé en décembre. Le poste n'était plus si “reporté” que ça, visiblement. »",
+      "revealsFactId": "f3"
+    },
+    {
+      "id": "q4",
+      "text": "Ton périmètre a changé ?",
+      "isKey": false,
+      "answer": "« On m'a retiré deux gros dossiers, “pour préparer la transition d'équipe”, dans le cadre de la réorganisation du service. Officiellement, ça n'a rien à voir avec moi. »",
+      "revealsFactId": "f4"
+    },
+    {
+      "id": "q5",
+      "text": "Comment va l'entreprise en ce moment ?",
+      "isKey": false,
+      "answer": "« Plutôt bien, mais la direction parle d'un “plan d'économies” depuis des mois. C'est leur explication officielle pour tout, y compris mon “report”. »",
+      "revealsFactId": "f5"
+    },
+    {
+      "id": "q6",
+      "text": "Tes évaluations passées ?",
+      "isKey": false,
+      "answer": "« Excellentes. Trois entretiens annuels d'affilée au niveau maximum, des félicitations écrites de ma directrice en décembre. C'est bien ce qui rend tout ça absurde. »",
+      "revealsFactId": "f6"
+    }
+  ],
+  "analysisHint": "Attention : dans un dossier de discrimination, on construit un faisceau d'indices. Ajouter des faits que l'employeur peut justifier objectivement affaiblit le dossier.",
+  "facts": [
+    {
+      "id": "f1",
+      "text": "Promotion confirmée par écrit, puis « reportée » une semaine exactement après l'annonce de la grossesse.",
+      "illegal": true,
+      "irregularityId": "irr1",
+      "explanation": "La coïncidence chronologique documentée est l'indice central : une mesure défavorable qui suit immédiatement l'annonce d'une grossesse laisse supposer une discrimination."
+    },
+    {
+      "id": "f2",
+      "text": "En réunion, devant témoins : « les jeunes mamans ont d'autres priorités, c'est humain ».",
+      "illegal": true,
+      "irregularityId": "irr2",
+      "explanation": "Propos lié au sexe et à la maternité, dégradant, tenu publiquement : c'est un agissement sexiste — et un indice supplémentaire de discrimination."
+    },
+    {
+      "id": "f3",
+      "text": "Le poste « reporté » a finalement été confié à un collègue moins expérimenté, non enceinte.",
+      "illegal": true,
+      "irregularityId": "irr1",
+      "explanation": "Le « report » n'en était pas un : le poste a été pourvu. La comparaison avec un profil moins qualifié renforce le faisceau d'indices."
+    },
+    {
+      "id": "f4",
+      "text": "Deux dossiers importants retirés « dans le cadre de la réorganisation du service ».",
+      "illegal": false,
+      "trapExplanation": "Piège du faisceau : la réorganisation relève du pouvoir de direction et l'employeur peut la justifier objectivement. L'invoquer noie les indices solides sous un fait contestable — le dossier s'affaiblit."
+    },
+    {
+      "id": "f5",
+      "text": "L'entreprise déploie un « plan d'économies » depuis plusieurs mois.",
+      "illegal": false,
+      "trapExplanation": "C'est l'argument de l'employeur, pas le vôtre : le plan d'économies est précisément la justification objective qu'il opposera. Le mettre dans le dossier, c'est plaider contre soi."
+    },
+    {
+      "id": "f6",
+      "text": "Évaluations excellentes et félicitations écrites un mois avant les faits.",
+      "illegal": false,
+      "trapExplanation": "Fait précieux comme contexte — il détruit l'argument de l'insuffisance professionnelle — mais il n'est pas illégal en lui-même. On le garde pour l'argumentation, pas dans la liste des irrégularités."
+    }
+  ],
+  "irregularities": [
+    {
+      "id": "irr1",
+      "label": "La promotion annulée à cause de la grossesse",
+      "foundations": [
+        {
+          "text": "Aucune mesure défavorable ne peut être fondée sur la grossesse : c'est une discrimination. La salariée présente des faits qui la laissent supposer ; c'est à l'employeur de prouver une justification étrangère.",
+          "article": "Art. L1132-1 et L1134-1 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "Une promotion promise oralement engage l'employeur comme un contrat signé.",
+          "article": "Art. 1113 C. civ.",
+          "correct": false,
+          "whyWrong": "Terrain fragile : prouver un engagement contractuel ferme est difficile. Le fondement puissant ici est la discrimination, avec son régime de preuve aménagé."
+        },
+        {
+          "text": "L'employeur doit maintenir le poste de la salariée à l'identique pendant toute la grossesse.",
+          "article": "Art. L1225-25 C. trav.",
+          "correct": false,
+          "whyWrong": "Ce texte garantit de retrouver son emploi (ou similaire) au retour du congé maternité — il ne fige pas le poste pendant la grossesse. Hors sujet ici."
+        }
+      ]
+    },
+    {
+      "id": "irr2",
+      "label": "« Les jeunes mamans ont d'autres priorités »",
+      "foundations": [
+        {
+          "text": "Tout agissement lié au sexe ayant pour effet de porter atteinte à la dignité ou de créer un environnement intimidant, hostile ou offensant est interdit.",
+          "article": "Art. L1142-2-1 C. trav.",
+          "correct": true
+        },
+        {
+          "text": "C'est du harcèlement moral.",
+          "article": "Art. L1152-1 C. trav.",
+          "correct": false,
+          "whyWrong": "Le harcèlement moral exige des agissements répétés. Pour une remarque sexiste isolée, le fondement précis est l'agissement sexiste — c'est exactement son domaine."
+        },
+        {
+          "text": "Une remarque isolée n'est jamais sanctionnable en droit du travail.",
+          "article": "Aucun texte ne dit cela",
+          "correct": false,
+          "whyWrong": "Faux : l'agissement sexiste n'exige pas la répétition. Une seule phrase peut suffire — et ici, elle éclaire en plus le mobile discriminatoire de l'annulation."
+        }
+      ]
+    }
+  ],
+  "sanctions": [
+    {
+      "id": "s1",
+      "plan": "Réparation à la salariée",
+      "question": "Que devient une mesure prise en raison de la grossesse (annulation de promotion, licenciement…) ?",
+      "options": ["Elle est valable mais indemnisée forfaitairement", "Elle est nulle : réintégration ou réparation intégrale", "Elle donne droit à un avertissement pour l'employeur"],
+      "correctIndex": 1,
+      "explanation": "Une mesure discriminatoire est nulle (art. L1132-4). En cas de licenciement nul, la salariée peut être réintégrée ou indemnisée — au minimum 6 mois de salaire (art. L1235-3-1), hors barème."
+    },
+    {
+      "id": "s2",
+      "plan": "Pénal",
+      "question": "La discrimination est aussi un délit pénal. Peine maximale pour une personne physique ?",
+      "options": ["3 750 € d'amende", "45 000 € d'amende et 3 ans de prison", "Une contravention de 135 €"],
+      "correctIndex": 1,
+      "explanation": "3 ans d'emprisonnement et 45 000 € d'amende (art. 225-1 et 225-2 C. pénal). Le Défenseur des droits peut être saisi gratuitement en parallèle."
+    },
+    {
+      "id": "s3",
+      "plan": "Personne morale",
+      "question": "Si l'employeur est une société, l'amende pénale encourue est multipliée par…",
+      "options": ["2", "5", "10"],
+      "correctIndex": 1,
+      "explanation": "Les personnes morales encourent le quintuple de l'amende (art. 131-38 C. pénal) : jusqu'à 225 000 € pour une discrimination. Le « c'est humain » du directeur peut coûter très cher à l'entreprise."
+    }
+  ],
+  "conseil": null,
+  "verdict": {
+    "outcome": "illegal",
+    "stampText": "ILLÉGAL",
+    "realCase": "Dans les affaires de ce type, le faisceau d'indices — chronologie serrée, propos sexiste devant témoins, poste finalement pourvu par un profil moins qualifié — fait basculer la charge de la preuve. Faute de justification objective étrangère à la grossesse, la discrimination est retenue et la mesure annulée.",
+    "jurisprudence": "En matière de discrimination, la salariée n'a pas à prouver l'intention : elle présente des faits qui laissent supposer la discrimination, et c'est à l'employeur de démontrer que sa décision repose sur des éléments objectifs étrangers à toute discrimination (art. L1134-1, jurisprudence constante)."
+  },
+  "fiches": ["fiche_discrimination_grossesse", "fiche_agissement_sexiste"],
+  "sources": [
+    {
+      "ref": "Art. L1132-1, L1132-4, L1134-1, L1142-2-1, L1235-3-1 C. trav. ; art. 225-1, 225-2, 131-38 C. pénal",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/",
+      "verifiedOn": "2026-07-14",
+      "note": "Fondements et montants à faire valider par le juriste partenaire avant production (PRD §10)."
+    }
+  ]
+}
